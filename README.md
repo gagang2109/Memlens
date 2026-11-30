@@ -3,15 +3,21 @@
 </p>
 
 <h1 align="center">Memlens</h1>
-<p align="center"><strong>Step through your C code. See the pointers. Rewind the mistake.</strong></p>
+<p align="center"><strong>Step through your C code. See memory change.</strong></p>
 
-**Try Memlens:** [memlensc.vercel.app](https://memlensc.vercel.app/)
+**[Open Memlens → memlensc.vercel.app](https://memlensc.vercel.app/)** · [Quick start](#try-it-in-a-minute) · [Report a bug](https://github.com/gagang2109/Memlens/issues)
 
-Memlens is a browser-based learning tool for C data structures and memory. Edit a program, run it, then explore its recorded execution one change at a time: stack frames, heap allocations, pointer arrows, and memory errors.
+## Watch the 42-second demo
 
-> **A teaching tool, not a full C compiler.** Memlens interprets a supported subset of C using simulated memory. It does not compile or execute native C, and its diagnostics can differ from gcc/clang or real hardware.
+[![Watch the Memlens launch demo: Your C code. Made visible.](docs/memlens-launch.jpg)](https://github.com/gagang2109/Memlens/blob/main/docs/memlens-launch.mp4)
 
-[Quick start](#try-it-in-a-minute) · [What you can explore](#what-you-can-explore) · [Controls](#controls) · [C support](#supported-c-subset) · [Run locally](#run-locally)
+[Open the video on GitHub](https://github.com/gagang2109/Memlens/blob/main/docs/memlens-launch.mp4) · [Download MP4 (7.5 MB)](https://github.com/gagang2109/Memlens/raw/refs/heads/main/docs/memlens-launch.mp4). Music: original *Light Circuit*, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Memlens is a browser-based teaching tool for C data structures. Paste your own code or pick a sample, run it, then step forward or backward through the recorded call stack, array cells, heap, pointer links and program output. Explore linked lists, trees, and graphs from supported data structures, or start with the built-in examples.
+
+> **C subset · Simulated memory.** Supports small examples using loops, functions, recursion, structs, arrays, and selected C library functions. It does not compile native C or model real hardware addresses. Some valid C programs will need a simpler equivalent. See the [supported subset and limitations](#supported-c-subset).
+
+[What you can explore](#what-you-can-explore) · [Controls](#controls) · [Run locally](#run-locally)
 
 ## See memory, not just output
 
