@@ -9,9 +9,9 @@
 
 ## Watch the 42-second demo
 
-[![Watch the Memlens launch demo: Your C code. Made visible.](docs/memlens-launch.jpg)](https://github.com/gagang2109/Memlens/blob/main/docs/memlens-launch.mp4)
+https://github.com/user-attachments/assets/14937599-d53b-4858-b7db-55be2df541f5
 
-[Open the video on GitHub](https://github.com/gagang2109/Memlens/blob/main/docs/memlens-launch.mp4) · [Download MP4 (7.5 MB)](https://github.com/gagang2109/Memlens/raw/refs/heads/main/docs/memlens-launch.mp4). Music: original *Light Circuit*, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+Music: original *Light Circuit*, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 Memlens is a browser-based teaching tool for C data structures. Paste your own code or pick a sample, run it, then step forward or backward through the recorded call stack, array cells, heap, pointer links and program output. Explore linked lists, trees, and graphs from supported data structures, or start with the built-in examples.
 
