@@ -11,8 +11,6 @@
 
 https://github.com/user-attachments/assets/14937599-d53b-4858-b7db-55be2df541f5
 
-Music: original *Light Circuit*, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-
 Memlens is a browser-based teaching tool for C data structures. Paste your own code or pick a sample, run it, then step forward or backward through the recorded call stack, array cells, heap, pointer links and program output. Explore linked lists, trees, and graphs from supported data structures, or start with the built-in examples.
 
 > **C subset · Simulated memory.** Supports small examples using loops, functions, recursion, structs, arrays, and selected C library functions. It does not compile native C or model real hardware addresses. Some valid C programs will need a simpler equivalent. See the [supported subset and limitations](#supported-c-subset).
